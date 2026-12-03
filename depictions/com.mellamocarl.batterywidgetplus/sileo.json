@@ -9,30 +9,92 @@
       "class": "DepictionStackView",
       "views": [
         {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 12,
+          "itemSize": "{220, 220}",
+          "screenshots": [
+            {
+              "url": "https://mellamocarl.github.io/repo/depictions/com.mellamocarl.batterywidgetplus/screenshots/widget-small.png",
+              "accessibilityText": "Small widget"
+            },
+            {
+              "url": "https://mellamocarl.github.io/repo/depictions/com.mellamocarl.batterywidgetplus/screenshots/widget-medium.png",
+              "accessibilityText": "Medium widget"
+            },
+            {
+              "url": "https://mellamocarl.github.io/repo/depictions/com.mellamocarl.batterywidgetplus/screenshots/widget-large.png",
+              "accessibilityText": "Large widget"
+            },
+            {
+              "url": "https://mellamocarl.github.io/repo/depictions/com.mellamocarl.batterywidgetplus/screenshots/settings.png",
+              "accessibilityText": "Settings"
+            }
+          ]
+        },
+        {
           "class": "DepictionMarkdownView",
           "markdown": "Adds more of your Apple devices to the native iOS **Batteries widget**, with their own icons and charging state.\n\n- **iPhone and Apple Watch over Wi‑Fi**: pair an iPhone once with a cable from Settings; after that, its battery and its Apple Watch's are read over your network.\n- **AirPods and Beats**: left, right and case levels from their Bluetooth advertisements. Only the ones paired with your device are shown.\n- **Bluetooth accessories** that expose the standard battery service.\n- **Mac**: your Mac's battery through AirBattery for macOS (Nearcast).\n\nConfigure it in **Settings → BatteryWidget+**."
         },
-        { "class": "DepictionSeparatorView" },
-        { "class": "DepictionHeaderView", "title": "Setup" },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Setup"
+        },
         {
           "class": "DepictionMarkdownView",
           "markdown": "**iPhone and Apple Watch**: connect the iPhone with a cable, tap **Pair iPhone by Cable**, then tap **Trust** on the iPhone. Pairing can take a couple of minutes. Both devices must be on the same Wi‑Fi network.\n\n**Mac**: in AirBattery's settings on the Mac, create a Group ID, turn on Nearcast and paste the Group ID in the tweak's settings."
         },
-        { "class": "DepictionSeparatorView" },
-        { "class": "DepictionTableTextView", "title": "Version", "text": "1.0.0" },
-        { "class": "DepictionTableTextView", "title": "Compatibility", "text": "iOS 15+, rootless" },
-        { "class": "DepictionTableTextView", "title": "Tested on", "text": "iOS 18.6, Dopamine" },
-        { "class": "DepictionTableTextView", "title": "Developer", "text": "MeLlamoCarl" },
-        { "class": "DepictionTableTextView", "title": "License", "text": "AGPL‑3.0" },
-        { "class": "DepictionTableButtonView", "title": "Source Code", "action": "https://github.com/MeLlamoCarl/BatteryWidgetPlus", "openExternal": true }
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "1.0.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Compatibility",
+          "text": "iOS 15+, rootless"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Tested on",
+          "text": "iOS 18.6, Dopamine"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "MeLlamoCarl"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "License",
+          "text": "AGPL‑3.0"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Source Code",
+          "action": "https://github.com/MeLlamoCarl/BatteryWidgetPlus",
+          "openExternal": true
+        }
       ]
     },
     {
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
-        { "class": "DepictionSubheaderView", "title": "1.0.0", "useBoldText": true },
-        { "class": "DepictionMarkdownView", "markdown": "First release." }
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "First release."
+        }
       ]
     }
   ]
