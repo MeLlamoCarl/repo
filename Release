@@ -1,0 +1,20 @@
+Origin: MeLlamoCarl
+Label: MeLlamoCarl
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm64 iphoneos-arm
+Components: main
+Description: Tweaks by MeLlamoCarl
+MD5Sum:
+ a3e657eb73290195521ecb076c428675 963 Packages
+ 0a1260e66afbacc7a8e68a0a41d2f629 531 Packages.gz
+ dd2d7d613b709bcf893c90ccdb7eabfa 611 Packages.bz2
+ 951224d787e3f630e96664892d35cb00 608 Packages.xz
+ 91e5ebd09a04b5ddf2a5ea89c0d1fd48 527 Packages.zst
+SHA256:
+ 4536cd92917867e73b227c9f8d1ace9c7a83e30ebd0116530dda876ea974d62e 963 Packages
+ c5d2f28692d37ff0f55e0de73f5c172cb672c5f109b0eabefa20c80be2c045ae 531 Packages.gz
+ 84eaf184ae2aedf49b3609866f032dd17755cee9bdf5dabebeacb5b4f835a1af 611 Packages.bz2
+ 0ab22943ebf1e66342c26748cd3390eadfb1144345555bafa56eb5dbb6ea54ee 608 Packages.xz
+ 1a6cb831a58341bccbf7c792872237f76d70629bd0441c156bf726011d24f11b 527 Packages.zst
