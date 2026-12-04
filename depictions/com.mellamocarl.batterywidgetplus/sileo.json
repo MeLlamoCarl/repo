@@ -52,7 +52,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.4"
+          "text": "1.0.5"
         },
         {
           "class": "DepictionTableTextView",
@@ -79,6 +79,25 @@
           "title": "Source Code",
           "action": "https://github.com/MeLlamoCarl/BatteryWidgetPlus",
           "openExternal": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Contact"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "X (@mellamocarl69)",
+          "action": "https://x.com/mellamocarl69",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "GitHub (MeLlamoCarl)",
+          "action": "https://github.com/MeLlamoCarl",
+          "openExternal": true
         }
       ]
     },
@@ -86,6 +105,15 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.5",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Contact links (X and GitHub) in Settings."
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.0.4",
