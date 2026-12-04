@@ -20,6 +20,7 @@ awk -v base="$BASE" '
       print "Depiction: " base "/depictions/" pkg "/"
       print "SileoDepiction: " base "/depictions/" pkg "/sileo.json"
       print "Icon: " base "/depictions/" pkg "/icon.png"
+      print "Header: " base "/assets/banner.png"
     }
     pkg = ""
   }
