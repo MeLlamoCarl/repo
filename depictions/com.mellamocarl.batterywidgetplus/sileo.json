@@ -33,7 +33,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Adds more of your Apple devices to the native **Batteries widget** on iPhone and iPad, with their own icons and charging state.\n\n- **Mac**: your Mac's battery through AirBattery for macOS (Nearcast).\n- **AirPods and Beats**: left, right and case levels from their Bluetooth advertisements. Only the ones paired with your device are shown.\n- **Bluetooth accessories** that expose the standard battery service.\n- **iPhone and Apple Watch over Wi‑Fi** (mainly for iPad): pair an iPhone once with a cable from Settings; after that, its battery and its Apple Watch's are read over your network.\n\nOn an iPhone, the widget already shows its own Apple Watch, so the Wi‑Fi source isn't needed there. On an iPad, it's the only way to see your iPhone and Apple Watch.\n\nConfigure it in **Settings → BatteryWidget+**."
+          "markdown": "Adds more of your Apple devices to the native **Batteries widget** on iPhone and iPad, with their own icons and charging state.\n\n- **Mac**: your Mac's battery through AirBattery for macOS (Nearcast).\n- **AirPods and Beats**: left, right and case levels from their Bluetooth advertisements. Only the ones paired with your device are shown.\n- **Bluetooth accessories** that expose the standard battery service.\n- **Other devices over Wi‑Fi** (optional): pair another iPhone or iPad once with a cable; after that, its battery and its Apple Watch's are read over your network. For example, your iPhone and Apple Watch on an iPad, or your iPad on an iPhone.\n\nConfigure it in **Settings → BatteryWidget+**."
         },
         {
           "class": "DepictionSeparatorView"
@@ -44,7 +44,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "**Mac**: in AirBattery's settings on the Mac, create a Group ID, turn on Nearcast and paste the Group ID in the tweak's settings.\n\n**iPhone and Apple Watch (on iPad)**: connect the iPhone to the iPad with a cable, tap **Pair iPhone by Cable**, then tap **Trust** on the iPhone. Pairing can take a couple of minutes. Both devices must be on the same Wi‑Fi network."
+          "markdown": "**Mac**: in AirBattery's settings on the Mac, create a Group ID, turn on Nearcast and paste the Group ID in the tweak's settings.\n\n**Other devices**: turn on **Other Devices over Wi‑Fi**, connect the other iPhone or iPad with a cable, tap **Pair by Cable** and tap **Trust** on that device. Pairing can take a couple of minutes. Both devices must be on the same Wi‑Fi network."
         },
         {
           "class": "DepictionSeparatorView"
@@ -52,7 +52,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.2"
+          "text": "1.0.3"
         },
         {
           "class": "DepictionTableTextView",
@@ -86,6 +86,15 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.3",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Other Devices over Wi‑Fi is now an optional switch on iPhone, iPad and iPod touch. Turning it on shows the pairing options.\n- Pair another iPhone or iPad from any device.\n- Centered icon."
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.0.2",
