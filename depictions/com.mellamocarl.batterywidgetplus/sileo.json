@@ -52,7 +52,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.0"
+          "text": "1.0.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -86,6 +86,15 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.1",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- On iPhone, the Wi‑Fi source and the pairing options are hidden: iOS already shows the iPhone's own Apple Watch.\n- New icon with a plus sign.\n- Updated description for iPhone and iPad."
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.0.0",

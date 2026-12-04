@@ -17,3 +17,22 @@ Depiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.battery
 SileoDepiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.batterywidgetplus/sileo.json
 Icon: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.batterywidgetplus/icon.png
 
+Package: com.mellamocarl.batterywidgetplus
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: MeLlamoCarl
+Installed-Size: 536
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), libimobiledevice6, usbmuxd2, preferenceloader
+Filename: debs/com.mellamocarl.batterywidgetplus_1.0.1_iphoneos-arm64.deb
+Size: 59780
+MD5sum: 0471346f7323f189a2468c04301d2dcb
+SHA1: 7978e442187fadc32044894619a2f87dbedb91b1
+SHA256: b612e80a4f53b0e83570d248a14693aa679538701dc9aaf4df736dd7279281e0
+Section: Tweaks
+Description: Adds your Mac (via AirBattery), AirPods, Beats and Bluetooth accessories to the Batteries widget on iPhone and iPad, plus your iPhone and Apple Watch over Wi-Fi on iPad.
+Author: MeLlamoCarl
+Name: BatteryWidget+
+Depiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.batterywidgetplus/
+SileoDepiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.batterywidgetplus/sileo.json
+Icon: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.batterywidgetplus/icon.png
+
