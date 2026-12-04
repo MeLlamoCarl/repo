@@ -74,3 +74,41 @@ Depiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.battery
 SileoDepiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.batterywidgetplus/sileo.json
 Icon: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.batterywidgetplus/icon.png
 
+Package: com.mellamocarl.batterywidgetplus
+Version: 1.0.4
+Architecture: iphoneos-arm
+Maintainer: MeLlamoCarl
+Installed-Size: 536
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), libimobiledevice6, usbmuxd2, preferenceloader
+Filename: debs/com.mellamocarl.batterywidgetplus_1.0.4_iphoneos-arm.deb
+Size: 59494
+MD5sum: cb8f256b51336af7ee2c4b1b5bdba29e
+SHA1: c5c7c53fcefdda3bc365c52b3b7003ee77daf4d5
+SHA256: d0eb449f1213f71c3133bcb61f9c05eef1fe19e621985f6c05b45a4529219d4c
+Section: Tweaks
+Description: Adds your Mac (via AirBattery), AirPods, Beats and Bluetooth accessories to the Batteries widget on iPhone and iPad, plus other iPhones and iPads with their Apple Watches over Wi-Fi.
+Author: MeLlamoCarl
+Name: BatteryWidget+
+Depiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.batterywidgetplus/
+SileoDepiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.batterywidgetplus/sileo.json
+Icon: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.batterywidgetplus/icon.png
+
+Package: com.mellamocarl.batterywidgetplus
+Version: 1.0.4
+Architecture: iphoneos-arm64
+Maintainer: MeLlamoCarl
+Installed-Size: 536
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), libimobiledevice6, usbmuxd2, preferenceloader
+Filename: debs/com.mellamocarl.batterywidgetplus_1.0.4_iphoneos-arm64.deb
+Size: 59618
+MD5sum: 18849240fb1f037ea764c8278e0f5c2c
+SHA1: 9c48cdb13a6134fdc31db8a2b033d524fd7d90b7
+SHA256: 288363617e477c341206502a4fb245d19636987f8d21c3e983c17462b1aeee9f
+Section: Tweaks
+Description: Adds your Mac (via AirBattery), AirPods, Beats and Bluetooth accessories to the Batteries widget on iPhone and iPad, plus other iPhones and iPads with their Apple Watches over Wi-Fi.
+Author: MeLlamoCarl
+Name: BatteryWidget+
+Depiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.batterywidgetplus/
+SileoDepiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.batterywidgetplus/sileo.json
+Icon: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.batterywidgetplus/icon.png
+
