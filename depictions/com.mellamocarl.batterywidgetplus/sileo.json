@@ -1,7 +1,7 @@
 {
   "minVersion": "0.4",
   "class": "DepictionTabView",
-  "headerImage": "",
+  "headerImage": "https://mellamocarl.github.io/repo/assets/banner.png",
   "tintColor": "#34C759",
   "tabs": [
     {

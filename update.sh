@@ -5,6 +5,11 @@ set -euo pipefail
 cd "$(dirname "$0")"
 BASE="https://mellamocarl.github.io/repo"
 
+# Every depiction without its own banner gets the shared one.
+for f in depictions/*/sileo.json; do
+  sed -i "" "s|\"headerImage\": \"\"|\"headerImage\": \"$BASE/assets/banner.png\"|" "$f"
+done
+
 dpkg-scanpackages --multiversion debs /dev/null 2>/dev/null > Packages.raw
 
 # Adds the depiction, icon and homepage fields for packages that have a folder in depictions/.
