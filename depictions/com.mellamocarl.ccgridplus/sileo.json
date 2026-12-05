@@ -1,0 +1,109 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "headerImage": "https://mellamocarl.github.io/repo/assets/banner.png",
+  "tintColor": "#8E8E93",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 12,
+          "itemSize": "{320, 224}",
+          "screenshots": [
+            {
+              "url": "https://mellamocarl.github.io/repo/depictions/com.mellamocarl.ccgridplus/screenshots/cc-landscape.png",
+              "accessibilityText": "Control Center, 11×10 grid"
+            },
+            {
+              "url": "https://mellamocarl.github.io/repo/depictions/com.mellamocarl.ccgridplus/screenshots/edit-landscape.png",
+              "accessibilityText": "Editing the larger grid"
+            },
+            {
+              "url": "https://mellamocarl.github.io/repo/depictions/com.mellamocarl.ccgridplus/screenshots/cc-portrait.png",
+              "accessibilityText": "Portrait"
+            },
+            {
+              "url": "https://mellamocarl.github.io/repo/depictions/com.mellamocarl.ccgridplus/screenshots/settings.png",
+              "accessibilityText": "Settings"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Expands the **iPad Control Center** grid to as many columns and rows as fit your iPad (stock iOS is 4×8). On an 11\" iPad Pro that's up to 11 columns and 10 rows; larger iPads get more.\n\n- **Stock look**: modules keep their original size and spacing.\n- **Modules stay put**: added columns appear on the left and rows at the bottom, so modules keep their place against the right edge.\n- **Separate layout**: your stock 4×8 layout is never touched, so it is still there when you boot without the jailbreak or disable the tweak.\n- **Works with CCSupport** and its third-party modules (not required).\n- **Respring without the passcode** from the tweak's settings.\n\nConfigure it in **Settings → CCGrid+** and tap **Respring**."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "1.0.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Compatibility",
+          "text": "iPad, iOS 18+, rootless and rootful"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Tested on",
+          "text": "iPad, iOS 18.6, Dopamine (rootless)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "MeLlamoCarl"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "License",
+          "text": "MIT"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Source Code",
+          "action": "https://github.com/MeLlamoCarl/CCGridPlus",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Contact"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "X (@mellamocarl69)",
+          "action": "https://x.com/mellamocarl69",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "GitHub (MeLlamoCarl)",
+          "action": "https://github.com/MeLlamoCarl",
+          "openExternal": true
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "First release."
+        }
+      ]
+    }
+  ]
+}
