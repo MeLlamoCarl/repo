@@ -238,3 +238,43 @@ SileoDepiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.cc
 Icon: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.ccgridplus/icon.png
 Header: https://mellamocarl.github.io/repo/assets/banner.png
 
+Package: com.mellamocarl.ccgridplus
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: MeLlamoCarl
+Installed-Size: 384
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 18.0), preferenceloader
+Filename: debs/com.mellamocarl.ccgridplus_1.0.1_iphoneos-arm64.deb
+Size: 40192
+MD5sum: f79cb1feac4bad36a4901ab6781bbd21
+SHA1: 523c242b2c3c240849f2aca453cec22721779f7b
+SHA256: 80018edff1d2f24b76036cb2ca008cd7e3ce3244e8f186ab7819e2fd59db72ab
+Section: Tweaks
+Description: Expands the iPad Control Center grid with more columns and rows, keeping a separate layout from stock iPadOS.
+Author: MeLlamoCarl
+Name: CCGrid+
+Depiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.ccgridplus/
+SileoDepiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.ccgridplus/sileo.json
+Icon: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.ccgridplus/icon.png
+Header: https://mellamocarl.github.io/repo/assets/banner.png
+
+Package: com.mellamocarl.ccgridplus
+Version: 1.0.1
+Architecture: iphoneos-arm
+Maintainer: MeLlamoCarl
+Installed-Size: 384
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 18.0), preferenceloader
+Filename: debs/com.mellamocarl.ccgridplus_1.0.1_iphoneos-arm.deb
+Size: 40096
+MD5sum: 8ac8ec989ffc6265d7e456039dbfbf0f
+SHA1: 04b69aaaf61160ef491f47192cb4391dca5cd770
+SHA256: 4ca505fa18b559e2d17c151d24224169e007f7e288d1ca3044dbe56180ab041d
+Section: Tweaks
+Description: Expands the iPad Control Center grid with more columns and rows, keeping a separate layout from stock iPadOS.
+Author: MeLlamoCarl
+Name: CCGrid+
+Depiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.ccgridplus/
+SileoDepiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.ccgridplus/sileo.json
+Icon: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.ccgridplus/icon.png
+Header: https://mellamocarl.github.io/repo/assets/banner.png
+

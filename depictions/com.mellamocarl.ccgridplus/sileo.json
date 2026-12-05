@@ -33,7 +33,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Expands the **iPad Control Center** grid to as many columns and rows as fit your iPad (stock iOS is 4×8). On an 11\" iPad Pro that's up to 11 columns and 10 rows; larger iPads get more.\n\n- **Stock look**: modules keep their original size and spacing.\n- **Modules stay put**: added columns appear on the left and rows at the bottom, so modules keep their place against the right edge.\n- **Separate layout**: your stock 4×8 layout is never touched, so it is still there when you boot without the jailbreak or disable the tweak.\n- **Works with CCSupport** and its third-party modules (not required).\n- **Respring without the passcode** from the tweak's settings.\n\nConfigure it in **Settings → CCGrid+** and tap **Respring**."
+          "markdown": "Expands the **iPad Control Center** grid to as many columns and rows as fit your iPad (stock iPadOS is 4×8). On an 11\" iPad Pro that's up to 11 columns and 10 rows; larger iPads get more.\n\n- **Stock look**: modules keep their original size and spacing.\n- **Modules stay put**: added columns appear on the left and rows at the bottom, so modules keep their place against the right edge.\n- **Separate layout**: your stock 4×8 layout is never touched, so it is still there when you boot without the jailbreak or disable the tweak.\n- **Works with CCSupport** and its third-party modules (not required).\n- **Respring without the passcode** from the tweak's settings.\n\nConfigure it in **Settings → CCGrid+** and tap **Respring**."
         },
         {
           "class": "DepictionSeparatorView"
@@ -41,17 +41,17 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.0"
+          "text": "1.0.1"
         },
         {
           "class": "DepictionTableTextView",
           "title": "Compatibility",
-          "text": "iPad, iOS 18+, rootless and rootful"
+          "text": "iPad, iPadOS 18+, rootless and rootful"
         },
         {
           "class": "DepictionTableTextView",
           "title": "Tested on",
-          "text": "iPad, iOS 18.6, Dopamine (rootless)"
+          "text": "iPad, iPadOS 18.6, Dopamine (rootless)"
         },
         {
           "class": "DepictionTableTextView",
@@ -94,6 +94,15 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.1",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Descriptions now say iPadOS instead of iOS where they refer to the iPad."
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.0.0",
