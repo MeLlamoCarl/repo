@@ -52,7 +52,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.5"
+          "text": "1.0.6"
         },
         {
           "class": "DepictionTableTextView",
@@ -105,6 +105,15 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.6",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Apple Watch battery stays visible: when the iPhone does not answer, the reading relayed by AirBattery for macOS is used.\n- Paired devices are read every minute, and the last Apple Watch reading is kept for 20 minutes.\n- The Apple Watch no longer shows up twice.\n- The Apple Watch keeps its real name even when the iPhone does not send it."
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.0.5",
