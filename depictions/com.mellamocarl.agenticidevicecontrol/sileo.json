@@ -1,0 +1,106 @@
+{
+  "minVersion": "0.4",
+  "class": "DepictionTabView",
+  "headerImage": "https://mellamocarl.github.io/repo/assets/banner.png",
+  "tintColor": "#FF4560",
+  "tabs": [
+    {
+      "tabname": "Details",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 12,
+          "itemSize": "{320, 224}",
+          "screenshots": [
+            {
+              "url": "https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/screenshots/tap-calculator.jpg",
+              "accessibilityText": "aic open and aic tap: 42 × 2 = 84 in Calculator"
+            },
+            {
+              "url": "https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/screenshots/type-search.jpg",
+              "accessibilityText": "aic type: searching Settings"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Lets **AI coding agents** like Claude Code or Codex see and control your device over SSH, so they can test the tweaks they build without you in the middle.\n\nThe package adds the `aic` command:\n\n- **See**: `aic screenshot` captures the screen in points, so a position read off the image is a position you can tap.\n- **Touch**: `tap`, `doubletap`, `longpress`, `swipe` and `drag`.\n- **Type**: `type` text with a virtual keyboard and `key` shortcuts such as `cmd+a`.\n- **Buttons**: `home`, `lock` and volume.\n- **Apps**: `open` a bundle ID or URL, and `info` for orientation, frontmost app and lock state.\n- **Respring without locking**: `aic respring` keeps the device unlocked.\n\nRun `aic help` over SSH for the full list.\n\n**Security**: anyone who can log in as root over SSH can see and control the screen. Change the default root password, and uninstall the tweak when you do not need it. The passcode screen cannot be captured and `aic` never unlocks the device."
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "1.0.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Devices",
+          "text": "iPhone, iPad, iPod touch"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Compatibility",
+          "text": "iOS 15+, rootless and rootful"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Tested on",
+          "text": "iPad, iPadOS 18.6, Dopamine (rootless)"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "MeLlamoCarl"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "License",
+          "text": "MIT"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Source Code",
+          "action": "https://github.com/MeLlamoCarl/AgenticiDeviceControl",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Contact"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "X (@mellamocarl69)",
+          "action": "https://x.com/mellamocarl69",
+          "openExternal": true
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "GitHub (MeLlamoCarl)",
+          "action": "https://github.com/MeLlamoCarl",
+          "openExternal": true
+        }
+      ]
+    },
+    {
+      "tabname": "Changelog",
+      "class": "DepictionStackView",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "First release."
+        }
+      ]
+    }
+  ]
+}

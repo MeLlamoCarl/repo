@@ -1,3 +1,43 @@
+Package: com.mellamocarl.agenticidevicecontrol
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: MeLlamoCarl
+Installed-Size: 240
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: debs/com.mellamocarl.agenticidevicecontrol_1.0.0_iphoneos-arm64.deb
+Size: 13400
+MD5sum: c6ae9600402ade3962d20a7f6113e968
+SHA1: acd30d4adf5f67e65973c1555dba51e1d969a24d
+SHA256: b0e38a72342c572d9c8bc77104c772a1db6e4206dcfc5e3953775f70a7d807ea
+Section: Tweaks
+Description: Lets AI coding agents see and control the screen over SSH: screenshots, taps, swipes, typing and hardware buttons.
+Author: MeLlamoCarl
+Name: AgenticiDeviceControl
+Depiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/
+SileoDepiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/sileo.json
+Icon: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/icon.png
+Header: https://mellamocarl.github.io/repo/assets/banner.png
+
+Package: com.mellamocarl.agenticidevicecontrol
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: MeLlamoCarl
+Installed-Size: 240
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: debs/com.mellamocarl.agenticidevicecontrol_1.0.0_iphoneos-arm.deb
+Size: 13298
+MD5sum: 35dcbe5dfb4f31a76fdd78793721bb03
+SHA1: f0cbf501a50731935aa25cb70bae1eaaf7720ffc
+SHA256: 01a13f7aa895f9dea92820c7be06e310bb8305d3eef8af9b359be1a0f81ac5b9
+Section: Tweaks
+Description: Lets AI coding agents see and control the screen over SSH: screenshots, taps, swipes, typing and hardware buttons.
+Author: MeLlamoCarl
+Name: AgenticiDeviceControl
+Depiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/
+SileoDepiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/sileo.json
+Icon: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/icon.png
+Header: https://mellamocarl.github.io/repo/assets/banner.png
+
 Package: com.mellamocarl.batterywidgetplus
 Version: 1.0.0
 Architecture: iphoneos-arm64

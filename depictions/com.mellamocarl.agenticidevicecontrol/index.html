@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="../../favicon.png">
+<title>AgenticiDeviceControl</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.5 -apple-system, system-ui, sans-serif; margin: 0; padding: 20px; max-width: 640px; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+  header img { width: 64px; height: 64px; border-radius: 14px; }
+  h1 { font-size: 22px; margin: 0; }
+  .sub { color: #8e8e93; font-size: 14px; }
+  h2 { font-size: 17px; margin-top: 24px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  td { padding: 6px 0; border-bottom: 1px solid rgba(128,128,128,.25); }
+  td:last-child { text-align: right; color: #8e8e93; }
+  a { color: #8e8e93; }
+  code { font-size: 14px; }
+  .shots { display: flex; gap: 10px; overflow-x: auto; padding: 8px 0; }
+  .shots img { height: 200px; border-radius: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <img src="icon.png" alt="">
+  <div><h1>AgenticiDeviceControl</h1><div class="sub">by MeLlamoCarl</div></div>
+</header>
+<p>Lets <b>AI coding agents</b> like Claude Code or Codex see and control your device over SSH, so they can test the tweaks they build without you in the middle.</p>
+<div class="shots">
+  <img src="screenshots/tap-calculator.jpg" alt="aic open and aic tap: 42 × 2 = 84 in Calculator">
+  <img src="screenshots/type-search.jpg" alt="aic type: searching Settings">
+</div>
+<p>The package adds the <code>aic</code> command:</p>
+<ul>
+  <li><b>See</b>: <code>aic screenshot</code> captures the screen in points, so a position read off the image is a position you can tap.</li>
+  <li><b>Touch</b>: <code>tap</code>, <code>doubletap</code>, <code>longpress</code>, <code>swipe</code> and <code>drag</code>.</li>
+  <li><b>Type</b>: <code>type</code> text with a virtual keyboard and <code>key</code> shortcuts such as <code>cmd+a</code>.</li>
+  <li><b>Buttons</b>: <code>home</code>, <code>lock</code> and volume.</li>
+  <li><b>Apps</b>: <code>open</code> a bundle ID or URL, and <code>info</code> for orientation, frontmost app and lock state.</li>
+  <li><b>Respring without locking</b>: <code>aic respring</code> keeps the device unlocked.</li>
+</ul>
+<p>Run <code>aic help</code> over SSH for the full list.</p>
+<p><b>Security</b>: anyone who can log in as root over SSH can see and control the screen. Change the default root password, and uninstall the tweak when you do not need it. The passcode screen cannot be captured and <code>aic</code> never unlocks the device.</p>
+<h2>Details</h2>
+<table>
+  <tr><td>Version</td><td>1.0.0</td></tr>
+  <tr><td>Devices</td><td>iPhone, iPad, iPod touch</td></tr>
+  <tr><td>Compatibility</td><td>iOS 15+, rootless and rootful</td></tr>
+  <tr><td>Tested on</td><td>iPad, iPadOS 18.6, Dopamine (rootless)</td></tr>
+  <tr><td>License</td><td>MIT</td></tr>
+</table>
+<p><a href="https://github.com/MeLlamoCarl/AgenticiDeviceControl">Source code on GitHub</a></p>
+<h2>Contact</h2>
+<p><a href="https://x.com/mellamocarl69">X (@mellamocarl69)</a> · <a href="https://github.com/MeLlamoCarl">GitHub (MeLlamoCarl)</a></p>
+</body>
+</html>
