@@ -26,6 +26,14 @@
               "accessibilityText": "Large widget"
             },
             {
+              "url": "https://mellamocarl.github.io/repo/depictions/com.mellamocarl.batterywidgetplus/screenshots/lock-screen.png",
+              "accessibilityText": "Lock Screen widgets"
+            },
+            {
+              "url": "https://mellamocarl.github.io/repo/depictions/com.mellamocarl.batterywidgetplus/screenshots/widget-gallery.png",
+              "accessibilityText": "Widget gallery"
+            },
+            {
               "url": "https://mellamocarl.github.io/repo/depictions/com.mellamocarl.batterywidgetplus/screenshots/settings.png",
               "accessibilityText": "Settings"
             }
