@@ -33,7 +33,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.0"
+          "text": "1.1.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -91,6 +91,15 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.1.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Added `aic record` (H.264 video + frame metrics), `aic audio` (system/process audio to `.m4a`/`.wav` with dBFS/silence metrics), `aic record --audio` (simultaneous H.264 + AAC muxing) and `aic stream` (localhost MJPEG).\n- Fixed video/stream orientation and clipping on landscape-scanout iPads."
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.0.0",
