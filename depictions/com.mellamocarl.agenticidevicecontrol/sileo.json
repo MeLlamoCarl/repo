@@ -33,7 +33,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.1.0"
+          "text": "1.2.0"
         },
         {
           "class": "DepictionTableTextView",
@@ -91,6 +91,15 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.2.0",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Added multi-touch gesture engine (`aic gesture`) with predefined system & in-app gestures (1- to 5-finger HID injection) and custom JSON keyframe gestures (`aic gesture custom`).\n- Added optional SpringBoard touch visualizer overlay (`aic touches on|off|status` / `--show-touches`), off by default."
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.1.0",
