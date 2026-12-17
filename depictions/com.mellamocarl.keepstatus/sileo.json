@@ -9,17 +9,6 @@
       "class": "DepictionStackView",
       "views": [
         {
-          "class": "DepictionVideoView",
-          "URL": "https://mellamocarl.github.io/repo/depictions/com.mellamocarl.keepstatus/screenshots/demo.mp4",
-          "width": 320,
-          "height": 223,
-          "alignment": 1,
-          "cornerRadius": 12,
-          "autoplay": true,
-          "loop": true,
-          "showPlaybackControls": false
-        },
-        {
           "class": "DepictionScreenshotsView",
           "itemCornerRadius": 12,
           "itemSize": "{320, 224}",
@@ -52,7 +41,22 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "Keeps the full **iPadOS status bar** visible in **Split View** when one of the two apps enters fullscreen (such as watching a video).\n\nNormally, when the left or right Split View app hides its status bar, you lose either the time & date or the Wi-Fi & battery indicators. **KeepStatus** smoothly relocates the hidden side's status bar elements onto the other app's status bar, aligned around its multitasking dots, and restores them when fullscreen ends.\n\n- **Automatic & zero configuration**: works out of the box with no settings to tweak.\n- **Smooth native animations**: elements fade in and out cleanly when entering or leaving fullscreen.\n- **All Split View layouts**: works in 50/50, 70/30, 30/70, landscape, and portrait.\n- **Native look**: uses iPadOS's own status bar regions without duplicating views."
+          "markdown": "Keeps the full **iPadOS status bar** visible in **Split View** when one of the two apps enters fullscreen (such as watching a video)."
+        },
+        {
+          "class": "DepictionVideoView",
+          "URL": "https://mellamocarl.github.io/repo/depictions/com.mellamocarl.keepstatus/screenshots/demo.mp4",
+          "width": 320,
+          "height": 223,
+          "alignment": 1,
+          "cornerRadius": 12,
+          "autoplay": true,
+          "loop": true,
+          "showPlaybackControls": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Normally, when the left or right Split View app hides its status bar, you lose either the time & date or the Wi-Fi & battery indicators. **KeepStatus** smoothly relocates the hidden side's status bar elements onto the other app's status bar, aligned around its multitasking dots, and restores them when fullscreen ends.\n\n- **Automatic & zero configuration**: works out of the box with no settings to tweak.\n- **Smooth native animations**: elements fade in and out cleanly when entering or leaving fullscreen.\n- **All Split View layouts**: works in 50/50, 70/30, 30/70, landscape, and portrait.\n- **Native look**: uses iPadOS's own status bar regions without duplicating views."
         },
         {
           "class": "DepictionSeparatorView"
