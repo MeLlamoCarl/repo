@@ -1,7 +1,7 @@
 {
   "minVersion": "0.4",
   "class": "DepictionTabView",
-  "headerImage": "https://mellamocarl.github.io/repo/assets/banner.png",
+  "headerImage": "https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/banner.png",
   "tintColor": "#FF4560",
   "tabs": [
     {

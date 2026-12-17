@@ -1,0 +1,36 @@
+{
+  "class": "FeaturedBannersView",
+  "itemSize": "{343, 193}",
+  "itemCornerRadius": 18,
+  "banners": [
+    {
+      "url": "https://mellamocarl.github.io/repo/assets/featured-repo.png",
+      "title": "MeLlamoCarl",
+      "displayText": false
+    },
+    {
+      "url": "https://mellamocarl.github.io/repo/depictions/com.mellamocarl.keepstatus/banner.png",
+      "title": "KeepStatus",
+      "package": "com.mellamocarl.keepstatus",
+      "displayText": false
+    },
+    {
+      "url": "https://mellamocarl.github.io/repo/depictions/com.mellamocarl.batterywidgetplus/banner.png",
+      "title": "BatteryWidget+",
+      "package": "com.mellamocarl.batterywidgetplus",
+      "displayText": false
+    },
+    {
+      "url": "https://mellamocarl.github.io/repo/depictions/com.mellamocarl.ccgridplus/banner.png",
+      "title": "CCGrid+",
+      "package": "com.mellamocarl.ccgridplus",
+      "displayText": false
+    },
+    {
+      "url": "https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/banner.png",
+      "title": "AgenticiDeviceControl",
+      "package": "com.mellamocarl.agenticidevicecontrol",
+      "displayText": false
+    }
+  ]
+}

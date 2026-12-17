@@ -16,7 +16,7 @@ Name: AgenticiDeviceControl
 Depiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/
 SileoDepiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/sileo.json
 Icon: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/icon.png
-Header: https://mellamocarl.github.io/repo/assets/banner.png
+Header: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/banner.png
 
 Package: com.mellamocarl.agenticidevicecontrol
 Version: 1.0.0
@@ -36,7 +36,7 @@ Name: AgenticiDeviceControl
 Depiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/
 SileoDepiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/sileo.json
 Icon: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/icon.png
-Header: https://mellamocarl.github.io/repo/assets/banner.png
+Header: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/banner.png
 
 Package: com.mellamocarl.agenticidevicecontrol
 Version: 1.1.0
@@ -56,7 +56,7 @@ Name: AgenticiDeviceControl
 Depiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/
 SileoDepiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/sileo.json
 Icon: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/icon.png
-Header: https://mellamocarl.github.io/repo/assets/banner.png
+Header: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/banner.png
 
 Package: com.mellamocarl.agenticidevicecontrol
 Version: 1.1.0
@@ -76,7 +76,7 @@ Name: AgenticiDeviceControl
 Depiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/
 SileoDepiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/sileo.json
 Icon: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/icon.png
-Header: https://mellamocarl.github.io/repo/assets/banner.png
+Header: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/banner.png
 
 Package: com.mellamocarl.agenticidevicecontrol
 Version: 1.2.0
@@ -96,7 +96,7 @@ Name: AgenticiDeviceControl
 Depiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/
 SileoDepiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/sileo.json
 Icon: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/icon.png
-Header: https://mellamocarl.github.io/repo/assets/banner.png
+Header: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/banner.png
 
 Package: com.mellamocarl.agenticidevicecontrol
 Version: 1.2.0
@@ -116,7 +116,7 @@ Name: AgenticiDeviceControl
 Depiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/
 SileoDepiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/sileo.json
 Icon: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/icon.png
-Header: https://mellamocarl.github.io/repo/assets/banner.png
+Header: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/banner.png
 
 Package: com.mellamocarl.batterywidgetplus
 Version: 1.0.0
