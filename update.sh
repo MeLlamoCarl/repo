@@ -5,9 +5,15 @@ set -euo pipefail
 cd "$(dirname "$0")"
 BASE="https://mellamocarl.github.io/repo"
 
-# Every depiction without its own banner gets the shared one.
+# Every depiction without its own banner gets its package banner if present, else the shared one.
 for f in depictions/*/sileo.json; do
-  sed -i "" "s|\"headerImage\": \"\"|\"headerImage\": \"$BASE/assets/banner.png\"|" "$f"
+  pkg=$(basename "$(dirname "$f")")
+  if [ -f "depictions/$pkg/banner.png" ]; then
+    hdr="$BASE/depictions/$pkg/banner.png"
+  else
+    hdr="$BASE/assets/banner.png"
+  fi
+  sed -i "" "s|\"headerImage\": \"\"|\"headerImage\": \"$hdr\"|" "$f"
 done
 
 dpkg-scanpackages --multiversion debs /dev/null 2>/dev/null > Packages.raw
@@ -20,7 +26,11 @@ awk -v base="$BASE" '
       print "Depiction: " base "/depictions/" pkg "/"
       print "SileoDepiction: " base "/depictions/" pkg "/sileo.json"
       print "Icon: " base "/depictions/" pkg "/icon.png"
-      print "Header: " base "/assets/banner.png"
+      if (system("test -f depictions/" pkg "/banner.png") == 0) {
+        print "Header: " base "/depictions/" pkg "/banner.png"
+      } else {
+        print "Header: " base "/assets/banner.png"
+      }
     }
     pkg = ""
   }
