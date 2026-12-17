@@ -53,4 +53,44 @@ HEAD
   done
 } > Release
 
+# Regenerates the package list in index.html between the PACKAGES markers.
+python3 - <<'PY'
+import html, os, re
+def vkey(v):
+    return [int(p) if p.isdigit() else p for p in re.split(r"[^0-9A-Za-z]+|(?<=\d)(?=\D)|(?<=\D)(?=\d)", v) if p]
+pkgs = {}
+for stanza in open("Packages", encoding="utf-8").read().split("\n\n"):
+    f = {}
+    for line in stanza.splitlines():
+        m = re.match(r"^([A-Za-z0-9-]+):\s?(.*)$", line)
+        if m and m.group(1) not in f:
+            f[m.group(1)] = m.group(2).strip()
+    p = f.get("Package")
+    if not p:
+        continue
+    old = pkgs.get(p)
+    try:
+        newer = old is None or vkey(f.get("Version", "")) >= vkey(old.get("Version", ""))
+    except TypeError:
+        newer = True
+    if newer:
+        pkgs[p] = f
+items = []
+for p, f in sorted(pkgs.items(), key=lambda kv: (kv[1].get("Name", kv[0]).lower(), kv[0])):
+    name = html.escape(f.get("Name", p))
+    desc = html.escape(f.get("Description", ""))
+    if os.path.isdir(f"depictions/{p}"):
+        label = f'<a href="depictions/{html.escape(p)}/">{name}</a>'
+    else:
+        label = f"<strong>{name}</strong>"
+    items.append(f"  <li>{label}: {desc}</li>" if desc else f"  <li>{label}</li>")
+block = "<!-- PACKAGES:START -->\n<ul>\n" + "\n".join(items) + "\n</ul>\n<!-- PACKAGES:END -->"
+src = open("index.html", encoding="utf-8").read()
+out, n = re.subn(r"<!-- PACKAGES:START -->.*?<!-- PACKAGES:END -->", lambda _: block, src, flags=re.S)
+if n != 1:
+    raise SystemExit("index.html: PACKAGES markers not found")
+if out != src:
+    open("index.html", "w", encoding="utf-8").write(out)
+PY
+
 echo "Index updated: $(grep -c '^Package:' Packages) package(s)."
