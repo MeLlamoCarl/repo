@@ -398,3 +398,43 @@ SileoDepiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.cc
 Icon: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.ccgridplus/icon.png
 Header: https://mellamocarl.github.io/repo/assets/banner.png
 
+Package: com.mellamocarl.keepstatus
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: MeLlamoCarl
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: debs/com.mellamocarl.keepstatus_1.0.0_iphoneos-arm64.deb
+Size: 7780
+MD5sum: 507722b0d3a35b276889f04163a44625
+SHA1: ff8fdf129bff982b00afda89e9ad9ba2f1c0942f
+SHA256: c6b4aaa01108a10033ab6f3357c45b9eae230a8085a7a156523c1f17e436537c
+Section: Tweaks
+Description: Keeps the full iPadOS status bar visible in Split View by relocating hidden leading or trailing items to the other app when one side enters fullscreen.
+Author: MeLlamoCarl
+Name: KeepStatus
+Depiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.keepstatus/
+SileoDepiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.keepstatus/sileo.json
+Icon: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.keepstatus/icon.png
+Header: https://mellamocarl.github.io/repo/assets/banner.png
+
+Package: com.mellamocarl.keepstatus
+Version: 1.0.0
+Architecture: iphoneos-arm
+Maintainer: MeLlamoCarl
+Installed-Size: 168
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: debs/com.mellamocarl.keepstatus_1.0.0_iphoneos-arm.deb
+Size: 7694
+MD5sum: 82b7d85ccb9a8a39f163449613eb7a69
+SHA1: 732a2f2da5c00997435de979d36b397d4f15d277
+SHA256: c2a60a3c9c53d8a4403b0c4e9e655a59e5357da4aa79aca1f5bdac974252f5d4
+Section: Tweaks
+Description: Keeps the full iPadOS status bar visible in Split View by relocating hidden leading or trailing items to the other app when one side enters fullscreen.
+Author: MeLlamoCarl
+Name: KeepStatus
+Depiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.keepstatus/
+SileoDepiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.keepstatus/sileo.json
+Icon: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.keepstatus/icon.png
+Header: https://mellamocarl.github.io/repo/assets/banner.png
+

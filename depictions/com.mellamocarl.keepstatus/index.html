@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="../../favicon.png">
+<title>KeepStatus</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 16px/1.5 -apple-system, system-ui, sans-serif; margin: 0; padding: 20px; max-width: 640px; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+  header img { width: 64px; height: 64px; border-radius: 14px; }
+  h1 { font-size: 22px; margin: 0; }
+  .sub { color: #8e8e93; font-size: 14px; }
+  h2 { font-size: 17px; margin-top: 24px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  td { padding: 6px 0; border-bottom: 1px solid rgba(128,128,128,.25); }
+  td:last-child { text-align: right; color: #8e8e93; }
+  a { color: #8e8e93; }
+  .demo { width: 100%; border-radius: 12px; margin: 12px 0; display: block; }
+  .shots { display: flex; gap: 10px; overflow-x: auto; padding: 8px 0; }
+  .shots img { height: 200px; border-radius: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <img src="icon.png" alt="KeepStatus icon">
+  <div><h1>KeepStatus</h1><div class="sub">by MeLlamoCarl</div></div>
+</header>
+<p>Keeps the full <b>iPadOS status bar</b> visible in <b>Split View</b> when one of the two apps enters fullscreen (such as watching a video). The hidden side's time &amp; date or Wi-Fi &amp; battery smoothly relocate to the visible app's status bar and return when fullscreen ends.</p>
+<img class="demo" src="screenshots/demo.gif" alt="KeepStatus demo">
+<ul>
+  <li><b>Automatic &amp; zero configuration</b>: works out of the box with no settings required.</li>
+  <li><b>Smooth native animations</b>: clean fade-in and fade-out transitions.</li>
+  <li><b>All Split View layouts</b>: 50/50, 70/30, 30/70, landscape, and portrait.</li>
+  <li><b>Native look</b>: uses iPadOS's own status bar regions around the multitasking dots.</li>
+</ul>
+<div class="shots">
+  <img src="screenshots/split-left-fs.png" alt="Left pane fullscreen">
+  <img src="screenshots/split-right-fs.png" alt="Right pane fullscreen">
+  <img src="screenshots/split-narrow-right.png" alt="Narrow split pane">
+  <img src="screenshots/split-wide-left.png" alt="Wide split pane">
+  <img src="screenshots/portrait-left-fs.png" alt="Portrait left fullscreen">
+  <img src="screenshots/portrait-right-fs.png" alt="Portrait right fullscreen">
+</div>
+<h2>Details</h2>
+<table>
+  <tr><td>Version</td><td>1.0.0</td></tr>
+  <tr><td>Compatibility</td><td>iPad, iPadOS 15+, rootless and rootful</td></tr>
+  <tr><td>Tested on</td><td>iPad, iPadOS 18.6, Dopamine (rootless)</td></tr>
+</table>
+<h2>Contact</h2>
+<p><a href="https://x.com/mellamocarl69">X (@mellamocarl69)</a> · <a href="https://github.com/MeLlamoCarl">GitHub (MeLlamoCarl)</a></p>
+</body>
+</html>
