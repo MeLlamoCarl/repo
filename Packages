@@ -118,6 +118,46 @@ SileoDepiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.ag
 Icon: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/icon.png
 Header: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/banner.png
 
+Package: com.mellamocarl.agenticidevicecontrol
+Version: 1.3.0
+Architecture: iphoneos-arm64
+Maintainer: MeLlamoCarl
+Installed-Size: 352
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: debs/com.mellamocarl.agenticidevicecontrol_1.3.0_iphoneos-arm64.deb
+Size: 44008
+MD5sum: effd90ef635b3d4ba59d9673c1b3f607
+SHA1: f3af11d3dcadb54330fd3a6117085af4e0b72c0b
+SHA256: cc8dd2eb225cccaa74990f137756c709f42c06ebbf8e48059dd77f7a61545667
+Section: Tweaks
+Description: Lets AI coding agents see and control the screen over SSH: screenshots, taps, swipes, typing and hardware buttons.
+Author: MeLlamoCarl
+Name: AgenticiDeviceControl
+Depiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/
+SileoDepiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/sileo.json
+Icon: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/icon.png
+Header: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/banner.png
+
+Package: com.mellamocarl.agenticidevicecontrol
+Version: 1.3.0
+Architecture: iphoneos-arm
+Maintainer: MeLlamoCarl
+Installed-Size: 352
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0)
+Filename: debs/com.mellamocarl.agenticidevicecontrol_1.3.0_iphoneos-arm.deb
+Size: 43872
+MD5sum: 7274a954f822ac2fdc7c1e5cb10db2b3
+SHA1: 71d73ce8bac16c0ad783e1e4a932311a72541ad7
+SHA256: 777c8e0cdc3074f9a0698bbe5b183e2376aa2970fffd581bca42f94a0765bb78
+Section: Tweaks
+Description: Lets AI coding agents see and control the screen over SSH: screenshots, taps, swipes, typing and hardware buttons.
+Author: MeLlamoCarl
+Name: AgenticiDeviceControl
+Depiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/
+SileoDepiction: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/sileo.json
+Icon: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/icon.png
+Header: https://mellamocarl.github.io/repo/depictions/com.mellamocarl.agenticidevicecontrol/banner.png
+
 Package: com.mellamocarl.batterywidgetplus
 Version: 1.0.0
 Architecture: iphoneos-arm64
