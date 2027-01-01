@@ -60,12 +60,12 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.7"
+          "text": "1.0.8"
         },
         {
           "class": "DepictionTableTextView",
           "title": "Compatibility",
-          "text": "iPhone and iPad, iOS 15+, rootless and rootful"
+          "text": "iPhone and iPad, iOS 17+, rootless and rootful"
         },
         {
           "class": "DepictionTableTextView",
@@ -113,6 +113,15 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.8",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Requires iOS 17 or later for now. iOS 15 and 16 will be supported again after some fixes."
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.0.7",
