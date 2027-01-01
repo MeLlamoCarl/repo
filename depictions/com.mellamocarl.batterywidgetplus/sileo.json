@@ -60,7 +60,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Version",
-          "text": "1.0.6"
+          "text": "1.0.7"
         },
         {
           "class": "DepictionTableTextView",
@@ -70,7 +70,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "Tested on",
-          "text": "iPad, iOS 18.6, Dopamine (rootless)"
+          "text": "iOS 17.6.1 and iPadOS 18.6, rootless"
         },
         {
           "class": "DepictionTableTextView",
@@ -113,6 +113,15 @@
       "tabname": "Changelog",
       "class": "DepictionStackView",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "1.0.7",
+          "useBoldText": true
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Fixed a respring loop on iOS 15.0."
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.0.6",
